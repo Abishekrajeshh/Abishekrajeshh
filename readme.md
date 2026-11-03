@@ -1,28 +1,45 @@
-<h1 align="center">Hello there 👋 this is Abishek Karnan Rajesh 
+<h1 align="center">Hello there 👋 this is Abishek Karnan Rajesh</h1>
 
+<p align="center"><b>Senior Financial Analyst · Healthcare FP&A · Building with data and AI</b></p>
 
 ### ⚜️ About Me
 
-🚀 **Currently Working On:**
-Driving financial strategy and profitability through **Financial Planning & Analysis (FP&A), financial modeling, and strategic planning**. I specialize in **building complex financial models (DCF, LBO, 3-statement)**, **conducting insightful variance analysis**, and **automating financial reporting** with SQL and Power BI.
+I've spent 5+ years in finance, most of it in healthcare FP&A, with earlier time building financial models for deals. My day job is the classic finance question: *did the money we spent do what we said it would?*
 
-🤝 **Looking to Collaborate On:**
-- **FP&A projects** focused on budgeting, forecasting, and P&L management.
-- **M&A and investment banking mandates** requiring due diligence and 3-statement modeling.
-- **Automating variance and performance reporting** using Power BI and SQL.
+Somewhere along the way I got tired of spending most of the month preparing numbers and only a sliver of it explaining them. So I started building: small automations, cleaner models, dashboards people actually open, and lately, workflows where AI does the first draft and I do the thinking.
+
+I sit where **finance, data, business and AI** meet. I like taking a messy, manual process and turning it into something that runs on its own, so the team can spend its time on the "so what."
+
+🔨 **What I Build:**
+- **Forecasting and planning models:** driver-based forecasts, budgets and scenario models leaders can trust.
+- **Automated reporting:** Power Automate flows that collect inputs and chase late replies, Power Query and SQL that clean data the same way every month, and dashboards in Tableau, MicroStrategy and Power BI.
+- **Business cases and ROI:** honest ones that separate *hard savings* from *capacity gains*, because time saved is not money saved.
+- **AI-assisted finance workflows:** AI drafts the variance commentary; a person checks every line before it goes anywhere.
+- **Financial models for deals:** DCF, LBO and 3-statement models, from scratch.
+
+🧭 **Something I Built Recently: AI Value Navigator**
+A working prototype of how an organization could track a portfolio of AI projects from pilot to proven value: a business case builder that shows ROI two ways (total value vs. hard savings only), a plan-vs-actual tracker that explains *why* a project is behind, and an AI-assisted reporting flow with a one-page leadership summary. *All data is made up. The point is the method.* · [Take a look](https://claude.ai/artifact/PyzEVrsuCAY4tFKpSejEH7)
+
+🧠 **How I Like to Work:**
+- Start with the most annoying task. It's usually the best thing to automate first.
+- Map the process before automating it. Otherwise you just get a faster mess.
+- Keep a human sign-off. Automation changes how a number is made, not who owns it.
+- Measure what you save. If you didn't track it, it didn't happen.
 
 📚 **Currently Learning:**
-- **Advanced M&A valuation techniques** and LBO modeling.
-- **Integrating predictive analytics** into long-range financial forecasting.
-- **Advanced financial systems** like Anaplan and Oracle Hyperion.
+- Using AI agents safely inside finance workflows.
+- Measuring the real value of AI investments across a portfolio.
+- Integrating predictive analytics into long-range financial forecasting.
+- Advanced M&A valuation techniques and LBO modeling.
 
 💡 **Ask Me About:**
-- 📊 **Building a 3-statement financial model** from scratch.
-- 📉 **Analyzing P&L variance** to find cost-saving opportunities.
-- 📈 **Creating automated Power BI dashboards** for financial KPIs (like MLR or revenue).
+- 📊 Building a 3-statement financial model from scratch.
+- 📉 Turning a P&L variance into a clear story (and a cost-saving opportunity).
+- ⚙️ Automating a manual finance process with Power Automate and Power Query.
+- 📈 Building dashboards for financial KPIs (like MLR or revenue).
 
 🎉 **Fun Fact:**
-I enjoy **digging through financial statements to find the 'story' behind the numbers**—all while debating whether **Excel or Power BI is the ultimate tool for financial analysis!**
+I enjoy digging through financial statements to find the "story" behind the numbers, all while debating whether **Excel or Power BI is the ultimate tool for financial analysis!**
 
 ---
  
@@ -31,7 +48,6 @@ I enjoy **digging through financial statements to find the 'story' behind the nu
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/abishekrajesh/) 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abishekrajeshh) 
 [![Medium](https://img.shields.io/badge/Medium-%23000000?style=for-the-badge&logo=medium&logoColor=white)](https://abishekrajeshh.medium.com/) 
-[![Portfolio](https://img.shields.io/badge/Portfolio-%23111111?style=for-the-badge&logo=netlify&logoColor=white)](https://abishekrajesh.netlify.app/)
 
 ## 💻 **Key Technologies**
 
@@ -65,6 +81,14 @@ I enjoy **digging through financial statements to find the 'story' behind the nu
 ![Financial Auditing](https://img.shields.io/badge/Financial%20Auditing-6C757D?style=for-the-badge) 
 ![Internal Controls](https://img.shields.io/badge/Internal%20Controls-6C757D?style=for-the-badge)
 
+### 🤖 Automation & AI
+
+![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=for-the-badge&logo=powerautomate&logoColor=white) 
+![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) 
+![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=for-the-badge&logo=microsoft&logoColor=white) 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white) 
+![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=for-the-badge&logo=openai&logoColor=white) 
+
 ### 🧑‍💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) 
@@ -84,6 +108,7 @@ I enjoy **digging through financial statements to find the 'story' behind the nu
 
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) 
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=Tableau&logoColor=white) 
+![MicroStrategy](https://img.shields.io/badge/MicroStrategy-D9232E?style=for-the-badge) 
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-E37400?style=for-the-badge&logo=googleanalytics&logoColor=white) 
 ![JMP (SAS)](https://img.shields.io/badge/JMP-0097DC?style=for-the-badge&logo=sas&logoColor=white) 
 ![Advanced Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoft-excel&logoColor=white) 
@@ -139,4 +164,3 @@ I enjoy **digging through financial statements to find the 'story' behind the nu
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
 
 [![](https://visitcount.itsvg.in/api?id=Abishekrajeshh&icon=0&color=12)](https://visitcount.itsvg.in)
-
