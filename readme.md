@@ -20,7 +20,7 @@ Each one runs in your browser, and all the sample numbers are made up.
 | [Headcount and OpEx Planner](https://github.com/Abishekrajeshh/headcount-opex-planner) | Plans team costs and shows what a hiring delay really saves | [Try it](https://abishekrajeshh.github.io/headcount-opex-planner/) |
 | [Forecast Accuracy Tracker](https://github.com/Abishekrajeshh/forecast-accuracy-tracker) | Checks whether a forecast beats simply using last month's number | [Try it](https://abishekrajeshh.github.io/forecast-accuracy-tracker/) |
 | [Home Care Cost per Case](https://github.com/Abishekrajeshh/home-care-cost-per-case) | Works out what one patient costs a month in home care or hospice | [Try it](https://abishekrajeshh.github.io/home-care-cost-per-case/) |
-| [Hospice Cap Watch](https://github.com/Abishekrajeshh/hospice-cap-watch) | Shows during the year whether a hospice may have to pay Medicare back | [Try it](https://hospice-cap-watch.netlify.app) |
+| [Hospice Cap Watch](https://github.com/Abishekrajeshh/hospice-cap-watch) | Follows a hospice from first referral to revenue by payer | [Try it](https://hospice-cap-watch.netlify.app) |
 
 There are four more: [Plan Data Checker](https://abishekrajeshh.github.io/plan-data-checker/), [Equipment Spend and Depreciation Planner](https://abishekrajeshh.github.io/equipment-depreciation-planner/), [New Business Milestones](https://abishekrajeshh.github.io/new-business-milestones/) and [Margin Issue Tree](https://abishekrajeshh.github.io/margin-issue-tree/).
 
