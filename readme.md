@@ -21,6 +21,7 @@ Each one runs in your browser, and all the sample numbers are made up.
 | [Forecast Accuracy Tracker](https://github.com/Abishekrajeshh/forecast-accuracy-tracker) | Checks whether a forecast beats simply using last month's number | [Try it](https://abishekrajeshh.github.io/forecast-accuracy-tracker/) |
 | [Home Care Cost per Case](https://github.com/Abishekrajeshh/home-care-cost-per-case) | Works out what one patient costs a month in home care or hospice | [Try it](https://abishekrajeshh.github.io/home-care-cost-per-case/) |
 | [Hospice Cap Watch](https://github.com/Abishekrajeshh/hospice-cap-watch) | Follows hospice referrals to admissions, revenue and margin, and compares hospice use by state | [Try it](https://hospice-cap-watch.netlify.app) |
+| [Profit to Cash](https://github.com/Abishekrajeshh/profit-to-cash) | Shows how a profitable agency can still run out of cash, and which change helps most | [Try it](https://abishekrajeshh.github.io/profit-to-cash/) |
 
 There are four more: [Plan Data Checker](https://abishekrajeshh.github.io/plan-data-checker/), [Equipment Spend and Depreciation Planner](https://abishekrajeshh.github.io/equipment-depreciation-planner/), [New Business Milestones](https://abishekrajeshh.github.io/new-business-milestones/) and [Margin Issue Tree](https://abishekrajeshh.github.io/margin-issue-tree/).
 
