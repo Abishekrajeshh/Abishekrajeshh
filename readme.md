@@ -1,64 +1,159 @@
-# Hi, I'm Abishek
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Abishek Karnan Rajesh. I make the numbers explain themselves. A chart of monthly variances where the small ones fade away and the two that matter stay.">
+</picture>
 
-**AI Financial Analyst. I embed with finance teams and ship tools that give analysts their month-end back.**
+<p align="center">
+  <a href="https://abishekrajesh.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="38" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/abishekrajesh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
+  <a href="https://abishekrajeshh.medium.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="38" alt="Medium stories"></picture></a>
+  <a href="https://public.tableau.com/app/profile/abishek.karnan.rajesh/vizzes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tableau-dark.svg"><img src="assets/link-tableau-light.svg" height="38" alt="Tableau"></picture></a>
+</p>
 
-I've spent more than five years in finance, most recently in healthcare FP&A in New York. The question I keep coming back to is simple: did the money we spent do what we said it would?
+## About me
 
-Too much of a finance month goes into preparing numbers, and too little into explaining them. So I build small tools that take care of the first part. AI can write the first draft. A person still checks it and owns the number.
+```yaml
+name:      Abishek Karnan Rajesh
+role:      Senior Financial Analyst, Personal Care and Hospice FP&A
+based:     New York area
+studied:   MS, Business Analytics and Project Management, UConn
+building:  small finance tools. AI drafts, a person decides
+asking:    did the money we spent do what we said it would?
+```
 
-[Portfolio](https://abishekrajesh.netlify.app/) · [LinkedIn](https://www.linkedin.com/in/abishekrajesh/) · [Medium](https://abishekrajeshh.medium.com/)
+Too much of a finance month goes into **preparing** numbers, and too little into **explaining** them. So I build small tools that take care of the first part. Then I write about what the numbers were trying to say.
 
-## Things I've built
+## Tools you can open right now
 
-Each one runs in your browser, and all the sample numbers are made up.
+They all run in your browser, and every sample number is made up. Click a picture to try one.
 
-| Tool | What it does | |
-|---|---|---|
-| [Mute the Noise](https://github.com/Abishekrajeshh/mute-the-noise-finance) | Hides small budget variances so you can see the ones that matter | [Try it](https://mute-the-noise-finance.netlify.app) |
-| [Finance Agent Logbook](https://github.com/Abishekrajeshh/finance-agent-logbook) | Keeps a record of what AI did, who checked it and what they decided | [Try it](https://finance-agent-logbook.netlify.app) |
-| [Month-End Variance Bridge](https://github.com/Abishekrajeshh/month-end-variance-bridge) | Splits a margin miss into volume, mix, price and unit cost | [Try it](https://abishekrajeshh.github.io/month-end-variance-bridge/) |
-| [Headcount and OpEx Planner](https://github.com/Abishekrajeshh/headcount-opex-planner) | Plans team costs and shows what a hiring delay really saves | [Try it](https://abishekrajeshh.github.io/headcount-opex-planner/) |
-| [Forecast Accuracy Tracker](https://github.com/Abishekrajeshh/forecast-accuracy-tracker) | Checks whether a forecast beats simply using last month's number | [Try it](https://abishekrajeshh.github.io/forecast-accuracy-tracker/) |
-| [Home Care Cost per Case](https://github.com/Abishekrajeshh/home-care-cost-per-case) | Works out what one patient costs a month in home care or hospice | [Try it](https://abishekrajeshh.github.io/home-care-cost-per-case/) |
-| [Hospice Cap Watch](https://github.com/Abishekrajeshh/hospice-cap-watch) | Follows hospice referrals to admissions, revenue and margin, and compares hospice use by state | [Try it](https://hospice-cap-watch.netlify.app) |
-| [Profit to Cash](https://github.com/Abishekrajeshh/profit-to-cash) | Shows how a profitable agency can still run out of cash, and which change helps most | [Try it](https://abishekrajeshh.github.io/profit-to-cash/) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://abishekrajeshh.github.io/quiet-leaks/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-quiet-leaks-dark.svg"><img src="assets/card-quiet-leaks-light.svg" width="100%" alt="Quiet Leaks"></picture></a><br>
+      <b><a href="https://abishekrajeshh.github.io/quiet-leaks/">Quiet Leaks</a></b><br>
+      Finds the small overspends that come back every month and never reach the report.<br>
+      <a href="https://github.com/Abishekrajeshh/quiet-leaks">See the code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://mute-the-noise-finance.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-mute-the-noise-dark.svg"><img src="assets/card-mute-the-noise-light.svg" width="100%" alt="Mute the Noise"></picture></a><br>
+      <b><a href="https://mute-the-noise-finance.netlify.app">Mute the Noise</a></b><br>
+      Hides small budget variances so you can see the ones that matter.<br>
+      <a href="https://github.com/Abishekrajeshh/mute-the-noise-finance">See the code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://abishekrajesh.netlify.app/rolling-forecast-builder/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-forecast-dark.svg"><img src="assets/card-forecast-light.svg" width="100%" alt="Rolling Forecast Builder"></picture></a><br>
+      <b><a href="https://abishekrajesh.netlify.app/rolling-forecast-builder/">Rolling Forecast Builder</a></b><br>
+      Shows where the next 12 months land, and whether the budget was realistic.<br>
+      <a href="https://github.com/Abishekrajeshh/rolling-forecast-builder">See the code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://hospice-cap-watch.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hospice-dark.svg"><img src="assets/card-hospice-light.svg" width="100%" alt="Hospice Cap Watch"></picture></a><br>
+      <b><a href="https://hospice-cap-watch.netlify.app">Hospice Cap Watch</a></b><br>
+      Follows a hospice from first referral to revenue and margin.<br>
+      <a href="https://github.com/Abishekrajeshh/hospice-cap-watch">See the code</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://finance-agent-logbook.netlify.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-logbook-dark.svg"><img src="assets/card-logbook-light.svg" width="100%" alt="Finance Agent Logbook"></picture></a><br>
+      <b><a href="https://finance-agent-logbook.netlify.app">Finance Agent Logbook</a></b><br>
+      Records what AI did, who checked it and what they decided.<br>
+      <a href="https://github.com/Abishekrajeshh/finance-agent-logbook">See the code</a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://enterprise-ai-adoption-dashboard.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-adoption-dark.svg"><img src="assets/card-adoption-light.svg" width="100%" alt="AI Adoption Dashboard"></picture></a><br>
+      <b><a href="https://enterprise-ai-adoption-dashboard.netlify.app/">AI Adoption Dashboard</a></b><br>
+      Who uses AI at work, how much, and what it costs.<br>
+      <a href="https://github.com/Abishekrajeshh/ai-adoption-dashboard">See the code</a>
+    </td>
+  </tr>
+</table>
 
-There are four more: [Plan Data Checker](https://abishekrajeshh.github.io/plan-data-checker/), [Equipment Spend and Depreciation Planner](https://abishekrajeshh.github.io/equipment-depreciation-planner/), [New Business Milestones](https://abishekrajeshh.github.io/new-business-milestones/) and [Margin Issue Tree](https://abishekrajeshh.github.io/margin-issue-tree/).
+### Find a tool by the question you have
+
+| The question | The tool |
+|---|---|
+| Is this plan full of mistakes? | [Plan Data Checker](https://abishekrajeshh.github.io/plan-data-checker/) |
+| What really moved the margin? | [Month-End Variance Bridge](https://abishekrajeshh.github.io/month-end-variance-bridge/) |
+| Why did we miss, and what should we do? | [Margin Issue Tree](https://abishekrajeshh.github.io/margin-issue-tree/) |
+| Does our forecast beat using last month's number? | [Forecast Accuracy Tracker](https://abishekrajeshh.github.io/forecast-accuracy-tracker/) |
+| What does a hiring delay really save? | [Headcount and OpEx Planner](https://abishekrajeshh.github.io/headcount-opex-planner/) |
+| When does this equipment hit the P&L? | [Equipment Spend and Depreciation Planner](https://abishekrajeshh.github.io/equipment-depreciation-planner/) |
+| Should we keep funding this new venture? | [New Business Milestones](https://abishekrajeshh.github.io/new-business-milestones/) |
+| What does one patient cost a month? | [Home Care Cost per Case](https://abishekrajeshh.github.io/home-care-cost-per-case/) |
+| How can we make a profit and still run out of cash? | [Profit to Cash](https://abishekrajeshh.github.io/profit-to-cash/) |
+| What do I wear today? (not finance, still useful) | [AI Stylist](https://ai-stylist-daily-outfit.netlify.app) |
+
+## How I work
+
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/how-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/how-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/how-dark.svg">
+  <img src="assets/how-light.svg" width="100%" alt="Start with the most annoying task. Map the process before touching it. Automate the preparing, not the judgment. A person signs off and still owns the number.">
+</picture>
+
+I also keep hard savings and time saved apart. Time saved is not money saved.
+
+## Stories behind the numbers
+
+- [The AI Budget Finished 7% Under. So Why Was November on Fire?](https://abishekrajeshh.medium.com/the-ai-budget-finished-7-under-so-why-was-november-on-fire-21556101003f)
+- [The $203,930 That Never Made the Variance Report](https://abishekrajeshh.medium.com/the-203-930-that-never-made-the-variance-report-c63f39731c4c)
+- [The Forecast Is $185,178 Short of Budget. I'd Question the Budget First.](https://abishekrajeshh.medium.com/the-forecast-is-185-178-short-of-budget-id-question-the-budget-first-c66976d96d58)
+- [A $951,202 Profit, and Not Enough Cash for April](https://abishekrajeshh.medium.com/a-951-202-profit-and-not-enough-cash-for-april-8078daa7d461)
+
+[Read them all on Medium](https://abishekrajeshh.medium.com/)
 
 ## Where I've worked
 
-**VNS Health**, Senior Financial Analyst, Personal Care and Hospice FP&A<br>
-Dec 2025 to now
+<details open>
+<summary><b>VNS Health</b>, Senior Financial Analyst, Personal Care and Hospice FP&A (Dec 2025 to now)</summary>
+
 - I run the yearly budget, monthly forecast and variance work for a $250M business unit.
 - I found a $300K monthly opportunity in the variance work and presented it to the CFO.
 - I rebuilt our reporting with AI templates, Python and Excel. It saves the team 40 to 80 hours a month.
 
-**Humana**, Senior Financial Analyst<br>
-Jun 2025 to Nov 2025
+</details>
+
+<details>
+<summary><b>Humana</b>, Senior Financial Analyst (Jun 2025 to Nov 2025)</summary>
+
 - I built Medicare and Medicaid forecasts that landed within 3% of actuals.
 - I ran the annual operating plan for $75M in medical spend.
 - I traced $420K in budget deviations back to their causes.
 
-**University of Connecticut**, Financial Operations Analyst<br>
-Aug 2023 to May 2025, while finishing my master's in Business Analytics and Project Management
+</details>
+
+<details>
+<summary><b>University of Connecticut</b>, Financial Operations Analyst (Aug 2023 to May 2025, while finishing my master's in Business Analytics and Project Management)</summary>
+
 - I managed a $2.1M department budget with 98% reconciliation accuracy.
 - I found $47K in misallocated grant spending and recovered the funds.
 
-**DoTech Technologies**, Senior Financial Analyst<br>
-Feb 2020 to Jul 2023
+</details>
+
+<details>
+<summary><b>DoTech Technologies</b>, Senior Financial Analyst (Feb 2020 to Jul 2023)</summary>
+
 - I built 3-statement and LBO models for live deals.
 - I automated deal reporting and cut the prep time by 60%.
 - I found $430K in overspending through monthly P&L reviews.
 
-## How I like to work
+</details>
 
-- Start with the most annoying task. It's usually the best one to automate first.
-- Map the process before automating it. Otherwise you just get a faster mess.
-- Keep a human sign-off. Automation changes how a number is made, not who owns it.
-- Keep hard savings and time saved apart. Time saved is not money saved.
+## What I use
 
-## Tools
+| | |
+|---|---|
+| **Finance** | Excel, Adaptive Planning, Anaplan, Hyperion |
+| **Data** | SQL, Python, Power BI, Tableau |
+| **Building** | Claude, Muse, Cursor, Figma, GitHub, Notion |
 
-**For building:** Muse, Claude, Figma, Cursor, GitHub, Notion
+<br>
 
-**For finance:** Excel, SQL, Python, Adaptive Planning, Anaplan, Hyperion, Power BI, Tableau
+**Have a month-end task everyone dreads?** [Send me a message on LinkedIn](https://www.linkedin.com/in/abishekrajesh/). That's usually the best one to start with.
