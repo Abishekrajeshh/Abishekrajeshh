@@ -6,10 +6,11 @@
 </picture>
 
 <p align="center">
-  <a href="https://abishekrajesh.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="38" alt="Portfolio"></picture></a>
-  <a href="https://www.linkedin.com/in/abishekrajesh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="38" alt="LinkedIn"></picture></a>
-  <a href="https://abishekrajeshh.medium.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="38" alt="Medium stories"></picture></a>
-  <a href="https://public.tableau.com/app/profile/abishek.karnan.rajesh/vizzes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tableau-dark.svg"><img src="assets/link-tableau-light.svg" height="38" alt="Tableau"></picture></a>
+  <a href="https://abishekrajesh.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="52" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/abishekrajesh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="52" alt="LinkedIn"></picture></a>
+  <a href="mailto:abishekrajesh.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="52" alt="Email"></picture></a>
+  <a href="https://abishekrajeshh.medium.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="52" alt="Medium stories"></picture></a>
+  <a href="https://public.tableau.com/app/profile/abishek.karnan.rajesh/vizzes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tableau-dark.svg"><img src="assets/link-tableau-light.svg" height="52" alt="Tableau"></picture></a>
 </p>
 
 ## About me
@@ -24,6 +25,44 @@ asking:    did the money we spent do what we said it would?
 ```
 
 Too much of a finance month goes into **preparing** numbers, and too little into **explaining** them. So I build small tools that take care of the first part. Then I write about what the numbers were trying to say.
+
+## Skills
+
+Click any box to see what it is and how I use it.
+
+**Finance**
+
+<p>
+  <a href="skills.md#budgeting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-budgeting-dark.svg"><img src="assets/skill-budgeting-light.svg" height="48" alt="Budgeting"></picture></a>
+  <a href="skills.md#forecasting"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-forecasting-dark.svg"><img src="assets/skill-forecasting-light.svg" height="48" alt="Forecasting"></picture></a>
+  <a href="skills.md#variance-analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-variance-analysis-dark.svg"><img src="assets/skill-variance-analysis-light.svg" height="48" alt="Variance analysis"></picture></a>
+  <a href="skills.md#financial-modeling"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-financial-modeling-dark.svg"><img src="assets/skill-financial-modeling-light.svg" height="48" alt="Financial modeling"></picture></a>
+  <a href="skills.md#excel"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-excel-dark.svg"><img src="assets/skill-excel-light.svg" height="48" alt="Excel"></picture></a>
+  <a href="skills.md#adaptive-planning"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-adaptive-planning-dark.svg"><img src="assets/skill-adaptive-planning-light.svg" height="48" alt="Adaptive Planning"></picture></a>
+  <a href="skills.md#anaplan"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-anaplan-dark.svg"><img src="assets/skill-anaplan-light.svg" height="48" alt="Anaplan"></picture></a>
+</p>
+
+**Data**
+
+<p>
+  <a href="skills.md#sql"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-sql-dark.svg"><img src="assets/skill-sql-light.svg" height="48" alt="SQL"></picture></a>
+  <a href="skills.md#python"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-python-dark.svg"><img src="assets/skill-python-light.svg" height="48" alt="Python"></picture></a>
+  <a href="skills.md#power-bi"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-power-bi-dark.svg"><img src="assets/skill-power-bi-light.svg" height="48" alt="Power BI"></picture></a>
+  <a href="skills.md#tableau"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-tableau-dark.svg"><img src="assets/skill-tableau-light.svg" height="48" alt="Tableau"></picture></a>
+  <a href="skills.md#snowflake"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-snowflake-dark.svg"><img src="assets/skill-snowflake-light.svg" height="48" alt="Snowflake"></picture></a>
+</p>
+
+**Building**
+
+<p>
+  <a href="skills.md#html-css-javascript"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-html-css-javascript-dark.svg"><img src="assets/skill-html-css-javascript-light.svg" height="48" alt="HTML, CSS, JavaScript"></picture></a>
+  <a href="skills.md#claude"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-claude-dark.svg"><img src="assets/skill-claude-light.svg" height="48" alt="Claude"></picture></a>
+  <a href="skills.md#cursor"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-cursor-dark.svg"><img src="assets/skill-cursor-light.svg" height="48" alt="Cursor"></picture></a>
+  <a href="skills.md#figma"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-figma-dark.svg"><img src="assets/skill-figma-light.svg" height="48" alt="Figma"></picture></a>
+  <a href="skills.md#github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/skill-github-dark.svg"><img src="assets/skill-github-light.svg" height="48" alt="GitHub"></picture></a>
+</p>
+
+Also on my list: Hyperion, Muse and Notion.
 
 ## Tools you can open right now
 
@@ -146,14 +185,23 @@ I also keep hard savings and time saved apart. Time saved is not money saved.
 
 </details>
 
-## What I use
+## My GitHub in numbers
 
-| | |
-|---|---|
-| **Finance** | Excel, Adaptive Planning, Anaplan, Hyperion |
-| **Data** | SQL, Python, Power BI, Tableau |
-| **Building** | Claude, Muse, Cursor, Figma, GitHub, Notion |
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/activity-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
+  <img src="assets/activity-light.svg" width="100%" alt="16 tools you can open now, 39 public repositories, 134 contributions this year. A small snake dances through the repositories.">
+</picture>
 
-<br>
+## Connect
 
-**Have a month-end task everyone dreads?** [Send me a message on LinkedIn](https://www.linkedin.com/in/abishekrajesh/). That's usually the best one to start with.
+**Have a month-end task everyone dreads?** Send it to me. That's usually the best one to start with.
+
+<p align="center">
+  <a href="https://abishekrajesh.netlify.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-portfolio-dark.svg"><img src="assets/link-portfolio-light.svg" height="52" alt="Portfolio"></picture></a>
+  <a href="https://www.linkedin.com/in/abishekrajesh/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="52" alt="LinkedIn"></picture></a>
+  <a href="mailto:abishekrajesh.work@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="52" alt="Email"></picture></a>
+  <a href="https://abishekrajeshh.medium.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-medium-dark.svg"><img src="assets/link-medium-light.svg" height="52" alt="Medium stories"></picture></a>
+  <a href="https://public.tableau.com/app/profile/abishek.karnan.rajesh/vizzes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-tableau-dark.svg"><img src="assets/link-tableau-light.svg" height="52" alt="Tableau"></picture></a>
+</p>
