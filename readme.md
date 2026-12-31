@@ -127,6 +127,7 @@ They all run in your browser, and every sample number is made up. Click a pictur
 | What does one patient cost a month? | [Home Care Cost per Case](https://abishekrajeshh.github.io/home-care-cost-per-case/) |
 | How can we make a profit and still run out of cash? | [Profit to Cash](https://abishekrajeshh.github.io/profit-to-cash/) |
 | How much of what we're owed will really arrive? | [Still Owed](https://abishekrajeshh.github.io/still-owed/) |
+| What breaks first if next year goes badly? | [Bad Year](https://abishekrajeshh.github.io/bad-year/) |
 | What do I wear today? (not finance, still useful) | [AI Stylist](https://ai-stylist-daily-outfit.netlify.app) |
 
 ## How I work
@@ -142,6 +143,7 @@ I also keep hard savings and time saved apart. Time saved is not money saved.
 
 ## Stories behind the numbers
 
+- [Her Budget Survives a Bad Year. Her Bank Account Doesn't.](https://abishekrajeshh.medium.com/her-budget-survives-a-bad-year-her-bank-account-doesnt-b3d6e3dd1c08)
 - [Maria Made $951,202. Some of It May Never Arrive.](https://abishekrajeshh.medium.com/maria-made-951-202-some-of-it-may-never-arrive-9b15a00343dd)
 - [The AI Budget Finished 7% Under. So Why Was November on Fire?](https://abishekrajeshh.medium.com/the-ai-budget-finished-7-under-so-why-was-november-on-fire-21556101003f)
 - [The $203,930 That Never Made the Variance Report](https://abishekrajeshh.medium.com/the-203-930-that-never-made-the-variance-report-c63f39731c4c)
@@ -193,7 +195,7 @@ I also keep hard savings and time saved apart. Time saved is not money saved.
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/activity-phone-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/activity-phone-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/activity-dark.svg">
-  <img src="assets/activity-light.svg" width="100%" alt="17 tools you can open now, 40 public repositories, 141 contributions this year. A small snake dances through the repositories.">
+  <img src="assets/activity-light.svg" width="100%" alt="18 tools you can open now, 41 public repositories, 147 contributions this year. A small snake dances through the repositories.">
 </picture>
 
 ## Connect
