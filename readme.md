@@ -143,6 +143,8 @@ I also keep hard savings and time saved apart. Time saved is not money saved.
 
 ## Stories behind the numbers
 
+- [Maria Went to Buy a Handbag. She Left Worried About Her Own Business.](https://abishekrajeshh.medium.com/maria-went-to-buy-a-handbag-she-left-worried-about-her-own-business-cd5575a86d5d)
+- [Maria's Idea Will Probably Fail. She Should Still Start It.](https://abishekrajeshh.medium.com/marias-idea-will-probably-fail-she-should-still-start-it-74b3ea825ac6)
 - [Her Budget Survives a Bad Year. Her Bank Account Doesn't.](https://abishekrajeshh.medium.com/her-budget-survives-a-bad-year-her-bank-account-doesnt-b3d6e3dd1c08)
 - [Maria Spent $120,000 in April. Her Profit Report Says $0.](https://abishekrajeshh.medium.com/maria-spent-120-000-in-april-her-profit-report-says-0-aba830be9662)
 - [Maria Made $951,202. Some of It May Never Arrive.](https://abishekrajeshh.medium.com/maria-made-951-202-some-of-it-may-never-arrive-9b15a00343dd)
